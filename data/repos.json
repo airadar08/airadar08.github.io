@@ -1,5 +1,24 @@
 [
  {
+  "slug": "cathrynlavery-diagram-design",
+  "repo": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "tagline": "An agent skill that draws clean diagrams as one self-contained HTML + SVG file",
+  "stars": "77.6k",
+  "trend": "+807",
+  "language": "HTML",
+  "license": "MIT",
+  "what": [
+   "54 diagram types, picked from a plain-words ask",
+   "Writes one .html file you open by double-click",
+   "Learns your site's palette and fonts"
+  ],
+  "read": "Editorial-looking diagrams from your agent, without hand-tuning Mermaid.",
+  "img": "repos/img/cathrynlavery-diagram-design.jpg",
+  "date": "2026-12-02",
+  "post": ""
+ },
+ {
   "slug": "firecrawl-firecrawl",
   "repo": "firecrawl/firecrawl",
   "url": "https://github.com/firecrawl/firecrawl",

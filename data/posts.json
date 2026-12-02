@@ -1,6 +1,22 @@
 [
  {
   "type": "Repo",
+  "title": "Trending AI repo: cathrynlavery/diagram-design",
+  "summary": "An agent skill that draws clean diagrams as one self-contained HTML + SVG file",
+  "points": [
+   "54 diagram types, picked from a plain-words ask",
+   "Writes one .html file you open by double-click",
+   "Learns your site's palette and fonts"
+  ],
+  "link": "repos/#cathrynlavery-diagram-design",
+  "source": "https://github.com/cathrynlavery/diagram-design",
+  "img": "repos/img/cathrynlavery-diagram-design.jpg",
+  "x_url": "",
+  "id": "2026-12-02-repo-cathrynlavery-diagram-design",
+  "date": "2026-12-02T19:14:57+05:30"
+ },
+ {
+  "type": "Repo",
   "title": "Trending AI repo: firecrawl/firecrawl",
   "summary": "Lets AI agents search the web and read any page as clean Markdown. Why it matters: clean, live web data for agents.",
   "points": [
