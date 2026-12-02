@@ -2,18 +2,33 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: firecrawl/firecrawl",
-  "summary": "Web data for AI agents: search, scrape and act on any page, returned as clean Markdown",
+  "summary": "Lets AI agents search the web and read any page as clean Markdown. Why it matters: clean, live web data for agents.",
   "points": [
-   "Turns any page into clean Markdown or JSON",
-   "Handles JavaScript-heavy pages and apps",
-   "Ships an MCP server, CLI and SDKs"
+   "★ 214.8k stars, +814 today",
+   "MCP server, CLI and SDKs",
+   "Handles JavaScript-heavy pages"
   ],
   "link": "repos/#firecrawl-firecrawl",
   "source": "https://github.com/firecrawl/firecrawl",
   "img": "repos/img/firecrawl-firecrawl.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2128033835036348456",
   "id": "2026-12-02-repo-firecrawl-firecrawl",
-  "date": "2026-12-02T13:17:48+05:30"
+  "date": "2026-12-02T13:19:37+05:30"
+ },
+ {
+  "type": "Fact",
+  "title": "NASA's 1998 Deep Space 1 carried Remote Agent, billed as the first AI to run a spacecraft unsupervised.",
+  "summary": "Why it matters: self-repair beats waiting on Earth.",
+  "points": [
+   "It planned its own tasks",
+   "It fixed 3 simulated faults"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2126356261344313788",
+  "date": "2026-11-27T22:13:33+05:30",
+  "link": "",
+  "source": "https://t.co/T80PY2Wj9S",
+  "img": "",
+  "id": "2026-11-27-fact-nasa-s-1998-deep-space-1-carried-remote-agent-billed-as-the-"
  },
  {
   "type": "Cheatsheet",
