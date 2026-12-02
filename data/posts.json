@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: firecrawl/firecrawl",
+  "summary": "Web data for AI agents: search, scrape and act on any page, returned as clean Markdown",
+  "points": [
+   "Turns any page into clean Markdown or JSON",
+   "Handles JavaScript-heavy pages and apps",
+   "Ships an MCP server, CLI and SDKs"
+  ],
+  "link": "repos/#firecrawl-firecrawl",
+  "source": "https://github.com/firecrawl/firecrawl",
+  "img": "repos/img/firecrawl-firecrawl.jpg",
+  "x_url": "",
+  "id": "2026-12-02-repo-firecrawl-firecrawl",
+  "date": "2026-12-02T13:17:48+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Text-to-SQL Explained cheatsheet",
   "summary": "Ask your database questions in plain English",

@@ -1,5 +1,24 @@
 [
  {
+  "slug": "firecrawl-firecrawl",
+  "repo": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "tagline": "Web data for AI agents: search, scrape and act on any page, returned as clean Markdown",
+  "stars": "214.8k",
+  "trend": "+814",
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "what": [
+   "Turns any page into clean Markdown or JSON",
+   "Handles JavaScript-heavy pages and apps",
+   "Ships an MCP server, CLI and SDKs"
+  ],
+  "read": "A go-to web layer for agents; run Local or self-host, or pay for Cloud extras",
+  "img": "repos/img/firecrawl-firecrawl.jpg",
+  "date": "2026-12-02",
+  "post": ""
+ },
+ {
   "slug": "zhouxiaoka-autoclip",
   "repo": "zhouxiaoka/autoclip",
   "url": "https://github.com/zhouxiaoka/autoclip",
