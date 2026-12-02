@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "LLM-as-a-Judge Explained cheatsheet",
+  "summary": "Using one AI model to grade another's answers",
+  "link": "cheatsheets/#llm-as-a-judge-explained",
+  "img": "cheatsheets/img/llm-as-a-judge-explained.jpg",
+  "id": "2026-12-02-cheatsheet-llm-as-a-judge-explained",
+  "date": "2026-12-02T20:12:20+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: cathrynlavery/diagram-design",
   "summary": "An agent skill that turns a plain ask into a clean diagram in one HTML + SVG file. Why it matters: agent diagrams that look designed, not default.",
