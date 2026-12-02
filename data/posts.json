@@ -6,10 +6,44 @@
   "link": "cheatsheets/#llm-as-a-judge-explained",
   "img": "cheatsheets/img/llm-as-a-judge-explained.jpg",
   "id": "2026-12-02-cheatsheet-llm-as-a-judge-explained",
-  "date": "2026-12-02T20:12:20+05:30",
-  "x_url": "",
+  "date": "2026-12-02T20:15:45+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2128138557835620573",
   "source": "",
-  "points": []
+  "points": [
+   "What it is, and why strong judges agree with humans 80%+ of the time",
+   "3 ways to judge: pairwise, single score, reference",
+   "The 4 known biases, and 5 steps to make it reliable"
+  ]
+ },
+ {
+  "type": "Fact",
+  "title": "In 1979, Stanford's Cart took about 5 hours to cross an obstacle course.",
+  "summary": "Why it matters: this lab's line led to Google's driverless car.",
+  "points": [
+   "1 meter, then a ~10 min pause to think",
+   "A sliding camera gave it stereo views"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128131867509678186",
+  "date": "2026-12-02T19:49:10+05:30",
+  "link": "",
+  "source": "https://t.co/gri4hT4Rxy",
+  "img": "",
+  "id": "2026-12-02-fact-in-1979-stanford-s-cart-took-about-5-hours-to-cross-an-obsta"
+ },
+ {
+  "type": "Fact",
+  "title": "At a 2011 Turing test, Cleverbot was judged 59.3% human. Real humans scored 63.3%.",
+  "summary": "Why it matters: it sounded human by borrowing human words.",
+  "points": [
+   "It replies with what a real person once said to a similar line",
+   "150M+ saved conversations"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128123923128856664",
+  "date": "2026-12-02T19:17:36+05:30",
+  "link": "",
+  "source": "https://en.wikipedia.org/wiki/Cleverbot",
+  "img": "",
+  "id": "2026-12-02-fact-at-a-2011-turing-test-cleverbot-was-judged-59-3-human-real-h"
  },
  {
   "type": "Repo",
