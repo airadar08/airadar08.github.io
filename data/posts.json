@@ -2,18 +2,34 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: obsidianmd/obsidian-skills",
-  "summary": "Official agent skills that teach AI agents to work with Obsidian notes and vaults",
+  "summary": "Official skills that let AI agents work in Obsidian vaults. Why it matters: agents can edit your notes.",
   "points": [
-   "Write Obsidian Markdown: wikilinks, embeds, callouts",
-   "Build Bases views and JSON Canvas boards",
-   "Drive vaults via Obsidian CLI and Headless sync"
+   "★ 56k stars, +2,082 this week",
+   "Works in Claude Code, Codex, Cursor",
+   "MIT licence"
   ],
   "link": "repos/#obsidianmd-obsidian-skills",
   "source": "https://github.com/obsidianmd/obsidian-skills",
   "img": "repos/img/obsidianmd-obsidian-skills.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2128471715638571426",
   "id": "2026-12-03-repo-obsidianmd-obsidian-skills",
-  "date": "2026-12-03T18:17:47+05:30"
+  "date": "2026-12-03T18:19:36+05:30"
+ },
+ {
+  "type": "News",
+  "title": "Anthropic plans an applied AI lab in India, due to run from early 2027.",
+  "summary": "Why it matters: Indian institutions pick the problems.",
+  "points": [
+   "Small team of local engineers",
+   "Existing models, public services",
+   "Government, research, non-profit partners"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128464933553865028",
+  "date": "2026-12-03T17:52:39+05:30",
+  "link": "",
+  "source": "https://t.co/tQqQKVKSXi",
+  "img": "",
+  "id": "2026-12-03-news-anthropic-plans-an-applied-ai-lab-in-india-due-to-run-from-e"
  },
  {
   "type": "Cheatsheet",
