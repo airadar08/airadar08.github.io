@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: obsidianmd/obsidian-skills",
+  "summary": "Official agent skills that teach AI agents to work with Obsidian notes and vaults",
+  "points": [
+   "Write Obsidian Markdown: wikilinks, embeds, callouts",
+   "Build Bases views and JSON Canvas boards",
+   "Drive vaults via Obsidian CLI and Headless sync"
+  ],
+  "link": "repos/#obsidianmd-obsidian-skills",
+  "source": "https://github.com/obsidianmd/obsidian-skills",
+  "img": "repos/img/obsidianmd-obsidian-skills.jpg",
+  "x_url": "",
+  "id": "2026-12-03-repo-obsidianmd-obsidian-skills",
+  "date": "2026-12-03T18:17:47+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Speculative Decoding Explained cheatsheet",
   "summary": "How LLMs answer 2–3x faster, same output",
