@@ -6,10 +6,29 @@
   "link": "cheatsheets/#batch-apis-explained",
   "img": "cheatsheets/img/batch-apis-explained.jpg",
   "id": "2026-12-03-cheatsheet-batch-apis-explained",
-  "date": "2026-12-03T23:34:58+05:30",
-  "x_url": "",
+  "date": "2026-12-03T23:36:53+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2128551561748152435",
   "source": "",
-  "points": []
+  "points": [
+   "What a batch API is and why it costs 50% less",
+   "The 4 steps: .jsonl file, upload, poll, collect",
+   "OpenAI vs Gemini limits, and when to skip it"
+  ]
+ },
+ {
+  "type": "News",
+  "title": "Mistral says its new Crashtral AI predicts frontal car-crash damage in seconds.",
+  "summary": "Why it matters: carmakers could screen designs faster, though certification stays physical.",
+  "points": [
+   "Trained on 40,000+ crash sims",
+   "Open weights due in January"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128550339829985772",
+  "date": "2026-12-03T23:32:02+05:30",
+  "link": "",
+  "source": "https://t.co/JcRoGvRsTq",
+  "img": "",
+  "id": "2026-12-03-news-mistral-says-its-new-crashtral-ai-predicts-frontal-car-crash"
  },
  {
   "type": "Repo",
