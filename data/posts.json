@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Batch APIs Explained cheatsheet",
+  "summary": "Run big AI jobs later, for half the price",
+  "link": "cheatsheets/#batch-apis-explained",
+  "img": "cheatsheets/img/batch-apis-explained.jpg",
+  "id": "2026-12-03-cheatsheet-batch-apis-explained",
+  "date": "2026-12-03T23:34:58+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: obsidianmd/obsidian-skills",
   "summary": "Official skills that let AI agents work in Obsidian vaults. Why it matters: agents can edit your notes.",
