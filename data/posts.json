@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Speculative Decoding Explained cheatsheet",
+  "summary": "How LLMs answer 2–3x faster, same output",
+  "link": "cheatsheets/#speculative-decoding-explained",
+  "img": "cheatsheets/img/speculative-decoding-explained.jpg",
+  "id": "2026-12-03-cheatsheet-speculative-decoding-explained",
+  "date": "2026-12-03T17:21:18+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "LLM-as-a-Judge Explained cheatsheet",
   "summary": "Using one AI model to grade another's answers",
   "link": "cheatsheets/#llm-as-a-judge-explained",
