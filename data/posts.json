@@ -2,18 +2,34 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: thesysdev/openui",
-  "summary": "An open standard and framework that lets AI models stream real UI, not just text",
+  "summary": "Lets AI models stream real UI (charts, forms) instead of text. Why it matters: chatbots can reply with working UI.",
   "points": [
-   "OpenUI Lang: compact, streaming-first UI language",
-   "Builds the system prompt from your components",
-   "Renders live in React, Vue, Svelte, Angular"
+   "★ 16.8k stars, +222 today",
+   "Up to 67% fewer tokens than JSON",
+   "React, Vue, Svelte, Angular"
   ],
   "link": "repos/#thesysdev-openui",
   "source": "https://github.com/thesysdev/openui",
   "img": "repos/img/thesysdev-openui.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2128850747962106019",
   "id": "2026-12-04-repo-thesysdev-openui",
-  "date": "2026-12-04T19:23:49+05:30"
+  "date": "2026-12-04T19:25:45+05:30"
+ },
+ {
+  "type": "News",
+  "title": "OpenAI's run-rate revenue stalled near $50B in November, WSJ reports.",
+  "summary": "Why it matters: one private metric at OpenAI can now rattle chip stocks worldwide.",
+  "points": [
+   "Nearly 20% below its Q4 target",
+   "GPT-6.2's lukewarm debut blamed",
+   "AI stocks sold off"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128849872061370622",
+  "date": "2026-12-04T19:22:16+05:30",
+  "link": "",
+  "source": "https://t.co/CPdAtKVPvg",
+  "img": "",
+  "id": "2026-12-04-news-openai-s-run-rate-revenue-stalled-near-50b-in-november-wsj-r"
  },
  {
   "type": "Cheatsheet",
