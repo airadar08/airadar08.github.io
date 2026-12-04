@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: thesysdev/openui",
+  "summary": "An open standard and framework that lets AI models stream real UI, not just text",
+  "points": [
+   "OpenUI Lang: compact, streaming-first UI language",
+   "Builds the system prompt from your components",
+   "Renders live in React, Vue, Svelte, Angular"
+  ],
+  "link": "repos/#thesysdev-openui",
+  "source": "https://github.com/thesysdev/openui",
+  "img": "repos/img/thesysdev-openui.jpg",
+  "x_url": "",
+  "id": "2026-12-04-repo-thesysdev-openui",
+  "date": "2026-12-04T19:23:49+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Batch APIs Explained cheatsheet",
   "summary": "Run big AI jobs later, for half the price",

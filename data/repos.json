@@ -1,5 +1,24 @@
 [
  {
+  "slug": "thesysdev-openui",
+  "repo": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "tagline": "An open standard and framework that lets AI models stream real UI, not just text",
+  "stars": "16.8k",
+  "trend": "+222",
+  "language": "TypeScript",
+  "license": "MIT",
+  "what": [
+   "OpenUI Lang: compact, streaming-first UI language",
+   "Builds the system prompt from your components",
+   "Renders live in React, Vue, Svelte, Angular"
+  ],
+  "read": "A practical way to ship generative UI, with up to 67% fewer tokens than JSON",
+  "img": "repos/img/thesysdev-openui.jpg",
+  "date": "2026-12-04",
+  "post": ""
+ },
+ {
   "slug": "obsidianmd-obsidian-skills",
   "repo": "obsidianmd/obsidian-skills",
   "url": "https://github.com/obsidianmd/obsidian-skills",
