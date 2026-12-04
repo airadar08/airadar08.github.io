@@ -6,10 +6,30 @@
   "link": "cheatsheets/#ai-agent-frameworks",
   "img": "cheatsheets/img/ai-agent-frameworks.jpg",
   "id": "2026-12-04-cheatsheet-ai-agent-frameworks",
-  "date": "2026-12-04T23:20:57+05:30",
-  "x_url": "",
+  "date": "2026-12-04T23:22:48+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2128910405292757200",
   "source": "",
-  "points": []
+  "points": [
+   "What a framework adds: agent loop, tools, state, tracing",
+   "LangGraph, CrewAI, OpenAI, Google and Microsoft kits in one table",
+   "Which one to pick for which job, plus 4 checks first"
+  ]
+ },
+ {
+  "type": "News",
+  "title": "DoorDash says intruders used AI tools to get user data.",
+  "summary": "Why it matters: real contact details can make a scam message look genuine.",
+  "points": [
+   "Names, emails, phones, addresses",
+   "No passwords or card details accessed",
+   "Number affected: not disclosed"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128910239328325918",
+  "date": "2026-12-04T23:22:08+05:30",
+  "link": "",
+  "source": "https://t.co/SqKG5z67wv",
+  "img": "",
+  "id": "2026-12-04-news-doordash-says-intruders-used-ai-tools-to-get-user-data"
  },
  {
   "type": "Repo",
