@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "AI Agent Frameworks cheatsheet",
+  "summary": "Pick the right toolkit for your AI agent",
+  "link": "cheatsheets/#ai-agent-frameworks",
+  "img": "cheatsheets/img/ai-agent-frameworks.jpg",
+  "id": "2026-12-04-cheatsheet-ai-agent-frameworks",
+  "date": "2026-12-04T23:20:57+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: thesysdev/openui",
   "summary": "Lets AI models stream real UI (charts, forms) instead of text. Why it matters: chatbots can reply with working UI.",
