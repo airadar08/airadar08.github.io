@@ -6,10 +6,14 @@
   "link": "cheatsheets/#pdf-parsing-for-ai",
   "img": "cheatsheets/img/pdf-parsing-for-ai.jpg",
   "id": "2026-12-05-cheatsheet-pdf-parsing-for-ai",
-  "date": "2026-12-05T21:17:29+05:30",
-  "x_url": "",
+  "date": "2026-12-05T21:19:24+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2129241737017315458",
   "source": "",
-  "points": []
+  "points": [
+   "Why PDFs scramble tables, columns and scans",
+   "Text extraction vs OCR vs layout models, and when to use each",
+   "A 5-step pipeline plus tools: PyMuPDF, Docling, MarkItDown"
+  ]
  },
  {
   "type": "Cheatsheet",
@@ -40,7 +44,7 @@
   "date": "2026-12-04T23:22:08+05:30",
   "link": "",
   "source": "https://t.co/SqKG5z67wv",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYtojg4aUAAjtFA?format=jpg&name=small",
   "id": "2026-12-04-news-doordash-says-intruders-used-ai-tools-to-get-user-data"
  },
  {
