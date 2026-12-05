@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "PDF Parsing for AI cheatsheet",
+  "summary": "Turn messy documents into text an LLM can use",
+  "link": "cheatsheets/#pdf-parsing-for-ai",
+  "img": "cheatsheets/img/pdf-parsing-for-ai.jpg",
+  "id": "2026-12-05-cheatsheet-pdf-parsing-for-ai",
+  "date": "2026-12-05T21:17:29+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "AI Agent Frameworks cheatsheet",
   "summary": "Pick the right toolkit for your AI agent",
   "link": "cheatsheets/#ai-agent-frameworks",
