@@ -1,5 +1,22 @@
 [
  {
+  "type": "Prompt pack",
+  "title": "FREE: 40 AI prompts for freelancers",
+  "summary": "40 copy-paste AI prompts to find clients, write proposals, price your work, handle tricky clients, deliver projects and get paid.",
+  "points": [
+   "Finding clients",
+   "Proposals & pricing",
+   "Client communication",
+   "Projects & delivery"
+  ],
+  "link": "prompt-packs/ai-prompts-for-freelancers/",
+  "img": "prompt-packs/ai-prompts-for-freelancers/cover.jpg",
+  "x_url": "",
+  "id": "pack-ai-prompts-for-freelancers",
+  "date": "2026-12-06T17:04:29+05:30",
+  "source": ""
+ },
+ {
   "type": "Cheatsheet",
   "title": "PDF Parsing for AI cheatsheet",
   "summary": "Turn messy documents into text an LLM can use",
