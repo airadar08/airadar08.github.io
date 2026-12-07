@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Model Merging Explained cheatsheet",
+  "summary": "Combine models' weights without retraining",
+  "link": "cheatsheets/#model-merging-explained",
+  "img": "cheatsheets/img/model-merging-explained.jpg",
+  "id": "2026-12-07-cheatsheet-model-merging-explained",
+  "date": "2026-12-07T20:11:56+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Prompt pack",
   "title": "FREE: 40 AI prompts for freelancers",
   "summary": "40 copy-paste AI prompts to find clients, write proposals, price your work, handle tricky clients, deliver projects and get paid.",
