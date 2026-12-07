@@ -6,10 +6,29 @@
   "link": "cheatsheets/#model-merging-explained",
   "img": "cheatsheets/img/model-merging-explained.jpg",
   "id": "2026-12-07-cheatsheet-model-merging-explained",
-  "date": "2026-12-07T20:11:56+05:30",
-  "x_url": "",
+  "date": "2026-12-07T20:13:46+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2129949996082774105",
   "source": "",
-  "points": []
+  "points": [
+   "What merging is: one model from several, no retraining",
+   "5 methods: linear, SLERP, TIES, DARE, passthrough",
+   "How to try it with mergekit, plus the catches"
+  ]
+ },
+ {
+  "type": "Fact",
+  "title": "In 2019, OpenAI's robot hand solved a Rubik's Cube after training only in simulation.",
+  "summary": "Why it matters: sim-to-real worked.",
+  "points": [
+   "60% success on easy scrambles, 20% on the hardest",
+   "A classic solver chose the moves; AI learned only hand control"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2129823127752573358",
+  "date": "2026-12-07T11:49:38+05:30",
+  "link": "",
+  "source": "https://t.co/qV7JB3tlW1",
+  "img": "https://pbs.twimg.com/media/HY6m0yZbcAA6dtr?format=jpg&name=small",
+  "id": "2026-12-07-fact-in-2019-openai-s-robot-hand-solved-a-rubik-s-cube-after-trai"
  },
  {
   "type": "Prompt pack",
@@ -27,6 +46,36 @@
   "id": "pack-ai-prompts-for-freelancers",
   "date": "2026-12-06T17:04:29+05:30",
   "source": ""
+ },
+ {
+  "type": "Fact",
+  "title": "In the late 1940s, Grey Walter built robot \"tortoises\" that went looking for light.",
+  "summary": "Takeaway: simple wiring can look surprisingly alive.",
+  "points": [
+   "Two vacuum tubes served as the brain",
+   "Low on battery, they headed back to a hutch to recharge"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2129249752411955634",
+  "date": "2026-12-05T21:51:15+05:30",
+  "link": "",
+  "source": "https://t.co/kc9sR1qw7v",
+  "img": "https://pbs.twimg.com/media/HYydVMUbYAAEsd9?format=jpg&name=small",
+  "id": "2026-12-05-fact-in-the-late-1940s-grey-walter-built-robot-tortoises-that-wen"
+ },
+ {
+  "type": "News",
+  "title": "MI6's chief wants AI models tested by independent evaluators before release, not after.",
+  "summary": "Why it matters: a released model can't be recalled, she argues.",
+  "points": [
+   "Warns of broad cyber disruption ahead",
+   "Wants humans at key decision points"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2129241760618663946",
+  "date": "2026-12-05T21:19:29+05:30",
+  "link": "",
+  "source": "https://t.co/5i2YSOECi9",
+  "img": "https://pbs.twimg.com/media/HYyWD8AbcAECMgq?format=jpg&name=small",
+  "id": "2026-12-05-news-mi6-s-chief-wants-ai-models-tested-by-independent-evaluators"
  },
  {
   "type": "Cheatsheet",
@@ -105,7 +154,7 @@
   "date": "2026-12-04T19:22:16+05:30",
   "link": "",
   "source": "https://t.co/CPdAtKVPvg",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYsxo-GaYAAGJZS?format=jpg&name=small",
   "id": "2026-12-04-news-openai-s-run-rate-revenue-stalled-near-50b-in-november-wsj-r"
  },
  {
@@ -136,7 +185,7 @@
   "date": "2026-12-03T23:32:02+05:30",
   "link": "",
   "source": "https://t.co/JcRoGvRsTq",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYohNrOawAA3qOg?format=jpg&name=small",
   "id": "2026-12-03-news-mistral-says-its-new-crashtral-ai-predicts-frontal-car-crash"
  },
  {
@@ -168,8 +217,24 @@
   "date": "2026-12-03T17:52:39+05:30",
   "link": "",
   "source": "https://t.co/tQqQKVKSXi",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYnTiL5aEAAYhko?format=jpg&name=small",
   "id": "2026-12-03-news-anthropic-plans-an-applied-ai-lab-in-india-due-to-run-from-e"
+ },
+ {
+  "type": "News",
+  "title": "Big Tech is urging a faster switch to post-quantum encryption.",
+  "summary": "Why it matters: start auditing your encryption.",
+  "points": [
+   "OpenAI, Google, Apple, Microsoft signed",
+   "NSA flagged a threat from AI firms' finds",
+   "Another US note: no immediate, widespread risk"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2128458352149795201",
+  "date": "2026-12-03T17:26:30+05:30",
+  "link": "",
+  "source": "https://t.co/ZFi5rgFdgL",
+  "img": "https://pbs.twimg.com/media/HYnNjTea8AAL97B?format=jpg&name=small",
+  "id": "2026-12-03-news-big-tech-is-urging-a-faster-switch-to-post-quantum-encryptio"
  },
  {
   "type": "Cheatsheet",
@@ -178,10 +243,14 @@
   "link": "cheatsheets/#speculative-decoding-explained",
   "img": "cheatsheets/img/speculative-decoding-explained.jpg",
   "id": "2026-12-03-cheatsheet-speculative-decoding-explained",
-  "date": "2026-12-03T17:21:18+05:30",
+  "date": "2026-12-03T17:24:09+05:30",
   "x_url": "https://x.com/ai_radar_/status/2128457759456903305",
   "source": "",
-  "points": []
+  "points": [
+   "How a small draft model makes LLMs 2–3x faster, same output",
+   "Draft model vs Medusa vs EAGLE, with speedups",
+   "When it helps less: big batches, MoE models"
+  ]
  },
  {
   "type": "Cheatsheet",
@@ -211,7 +280,7 @@
   "date": "2026-12-02T19:49:10+05:30",
   "link": "",
   "source": "https://t.co/gri4hT4Rxy",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYikn2uaUAAGjWb?format=jpg&name=small",
   "id": "2026-12-02-fact-in-1979-stanford-s-cart-took-about-5-hours-to-cross-an-obsta"
  },
  {
@@ -226,7 +295,7 @@
   "date": "2026-12-02T19:17:36+05:30",
   "link": "",
   "source": "https://en.wikipedia.org/wiki/Cleverbot",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYidZ6kaoAAHmHU?format=jpg&name=small",
   "id": "2026-12-02-fact-at-a-2011-turing-test-cleverbot-was-judged-59-3-human-real-h"
  },
  {
@@ -272,7 +341,7 @@
   "date": "2026-11-27T22:13:33+05:30",
   "link": "",
   "source": "https://t.co/T80PY2Wj9S",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYJVuD_bUAAivUI?format=jpg&name=small",
   "id": "2026-11-27-fact-nasa-s-1998-deep-space-1-carried-remote-agent-billed-as-the-"
  },
  {
@@ -304,7 +373,7 @@
   "date": "2026-11-27T13:50:16+05:30",
   "link": "",
   "source": "https://en.wikipedia.org/wiki/Navlab",
-  "img": "",
+  "img": "https://pbs.twimg.com/media/HYHiiOyaEAApsoq?format=jpg&name=small",
   "id": "2026-11-27-fact-in-1995-a-carnegie-mellon-minivan-steered-itself-2-850-miles"
  },
  {
