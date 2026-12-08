@@ -1,6 +1,22 @@
 [
  {
   "type": "Repo",
+  "title": "Trending AI repo: magnitudedev/magnitude",
+  "summary": "Open source engine that runs big open models on everyday Macs and PCs",
+  "points": [
+   "Spreads models across GPU, RAM and SSD",
+   "Tunes kernels for your exact chip",
+   "OpenAI-compatible API, runs fully offline"
+  ],
+  "link": "repos/#magnitudedev-magnitude",
+  "source": "https://github.com/magnitudedev/magnitude",
+  "img": "repos/img/magnitudedev-magnitude.jpg",
+  "x_url": "",
+  "id": "2026-12-08-repo-magnitudedev-magnitude",
+  "date": "2026-12-08T18:17:06+05:30"
+ },
+ {
+  "type": "Repo",
   "title": "Trending AI repo: Niko1221/Strata",
   "summary": "Free app that runs big AI models on your own PC or Mac. Why it matters: big local models, no cloud bill.",
   "points": [

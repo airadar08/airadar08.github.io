@@ -1,5 +1,24 @@
 [
  {
+  "slug": "magnitudedev-magnitude",
+  "repo": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "tagline": "Open source engine that runs big open models on everyday Macs and PCs",
+  "stars": "12.4k",
+  "trend": "+2,079",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "what": [
+   "Spreads models across GPU, RAM and SSD",
+   "Tunes kernels for your exact chip",
+   "OpenAI-compatible API, runs fully offline"
+  ],
+  "read": "Big local models without a big GPU, if your SSD is fast",
+  "img": "repos/img/magnitudedev-magnitude.jpg",
+  "date": "2026-12-08",
+  "post": ""
+ },
+ {
   "slug": "niko1221-strata",
   "repo": "Niko1221/Strata",
   "url": "https://github.com/Niko1221/Strata",
