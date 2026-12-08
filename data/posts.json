@@ -6,10 +6,29 @@
   "link": "cheatsheets/#agents-md-explained",
   "img": "cheatsheets/img/agents-md-explained.jpg",
   "id": "2026-12-08-cheatsheet-agents-md-explained",
-  "date": "2026-12-08T20:38:30+05:30",
-  "x_url": "",
+  "date": "2026-12-08T20:40:29+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2130319107786698976",
   "source": "",
-  "points": []
+  "points": [
+   "What AGENTS.md is and where it goes in your repo",
+   "What to put in it: commands, boundaries, PR rules",
+   "Which file wins in a monorepo, plus tips to write it well"
+  ]
+ },
+ {
+  "type": "Fact",
+  "title": "In 1980, John Searle imagined a man \"passing\" a Chinese Turing test without understanding Chinese.",
+  "summary": "Why it matters: fluent output isn't proof of understanding.",
+  "points": [
+   "He just follows an English rulebook",
+   "Still disputed, now argued over for LLMs"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2130317700354482460",
+  "date": "2026-12-08T20:34:53+05:30",
+  "link": "",
+  "source": "https://t.co/GWbSZiHmod",
+  "img": "",
+  "id": "2026-12-08-fact-in-1980-john-searle-imagined-a-man-passing-a-chinese-turing-"
  },
  {
   "type": "Repo",
