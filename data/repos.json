@@ -1,5 +1,24 @@
 [
  {
+  "slug": "niko1221-strata",
+  "repo": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "tagline": "Run big open AI models on your own computer: chat, code and images, locally",
+  "stars": "56.9k",
+  "trend": "+2,852",
+  "language": "C++",
+  "license": "MIT",
+  "what": [
+   "Desktop app for Windows, Linux and Mac",
+   "Terminal app: install, then strata launch",
+   "Model packs sized for 12, 24 or 32 GiB GPUs"
+  ],
+  "read": "A one-click way to run big models locally on NVIDIA, AMD, Intel or Apple hardware",
+  "img": "repos/img/niko1221-strata.jpg",
+  "date": "2026-12-08",
+  "post": ""
+ },
+ {
   "slug": "thesysdev-openui",
   "repo": "thesysdev/openui",
   "url": "https://github.com/thesysdev/openui",

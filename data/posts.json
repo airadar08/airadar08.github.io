@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: Niko1221/Strata",
+  "summary": "Run big open AI models on your own computer: chat, code and images, locally",
+  "points": [
+   "Desktop app for Windows, Linux and Mac",
+   "Terminal app: install, then strata launch",
+   "Model packs sized for 12, 24 or 32 GiB GPUs"
+  ],
+  "link": "repos/#niko1221-strata",
+  "source": "https://github.com/Niko1221/Strata",
+  "img": "repos/img/niko1221-strata.jpg",
+  "x_url": "",
+  "id": "2026-12-08-repo-niko1221-strata",
+  "date": "2026-12-08T13:17:06+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Model Merging Explained cheatsheet",
   "summary": "Combine models' weights without retraining",
