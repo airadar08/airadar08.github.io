@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "AGENTS.md explained cheatsheet",
+  "summary": "A README written for your coding agent",
+  "link": "cheatsheets/#agents-md-explained",
+  "img": "cheatsheets/img/agents-md-explained.jpg",
+  "id": "2026-12-08-cheatsheet-agents-md-explained",
+  "date": "2026-12-08T20:38:30+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: magnitudedev/magnitude",
   "summary": "Open source engine that runs big open models on everyday Macs and PCs",
