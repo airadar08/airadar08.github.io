@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: andrewyng/openworker",
+  "summary": "Open-source AI coworker desktop app, plus an SDK to build your own agent apps",
+  "points": [
+   "Research, write, review code, run tasks",
+   "Bring your own model key or local Ollama",
+   "Approval gates, audit trail, sandboxing"
+  ],
+  "link": "repos/#andrewyng-openworker",
+  "source": "https://github.com/andrewyng/openworker",
+  "img": "repos/img/andrewyng-openworker.jpg",
+  "x_url": "",
+  "id": "2026-12-10-repo-andrewyng-openworker",
+  "date": "2026-12-10T00:44:55+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "AGENTS.md explained cheatsheet",
   "summary": "A README written for your coding agent",

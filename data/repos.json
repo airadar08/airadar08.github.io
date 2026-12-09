@@ -1,5 +1,24 @@
 [
  {
+  "slug": "andrewyng-openworker",
+  "repo": "andrewyng/openworker",
+  "url": "https://github.com/andrewyng/openworker",
+  "tagline": "Open-source AI coworker desktop app, plus an SDK to build your own agent apps",
+  "stars": "22.5k",
+  "trend": "+2,300",
+  "language": "Python",
+  "license": "MIT",
+  "what": [
+   "Research, write, review code, run tasks",
+   "Bring your own model key or local Ollama",
+   "Approval gates, audit trail, sandboxing"
+  ],
+  "read": "Safety-first agent design; desktop app is still an open beta",
+  "img": "repos/img/andrewyng-openworker.jpg",
+  "date": "2026-12-10",
+  "post": ""
+ },
+ {
   "slug": "magnitudedev-magnitude",
   "repo": "magnitudedev/magnitude",
   "url": "https://github.com/magnitudedev/magnitude",
