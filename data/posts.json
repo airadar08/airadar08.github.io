@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "GEO: AI Search Optimization cheatsheet",
+  "summary": "Get your content cited in AI answers",
+  "link": "cheatsheets/#geo-ai-search-optimization",
+  "img": "cheatsheets/img/geo-ai-search-optimization.jpg",
+  "id": "2026-12-10-cheatsheet-geo-ai-search-optimization",
+  "date": "2026-12-10T21:56:04+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "GPU Memory for LLMs cheatsheet",
   "summary": "How much VRAM a model needs, and how to cut it",
   "link": "cheatsheets/#gpu-memory-for-llms",
