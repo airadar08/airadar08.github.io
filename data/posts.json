@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "GPU Memory for LLMs cheatsheet",
+  "summary": "How much VRAM a model needs, and how to cut it",
+  "link": "cheatsheets/#gpu-memory-for-llms",
+  "img": "cheatsheets/img/gpu-memory-for-llms.jpg",
+  "id": "2026-12-10-cheatsheet-gpu-memory-for-llms",
+  "date": "2026-12-10T17:34:43+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: andrewyng/openworker",
   "summary": "Open-source AI coworker desktop app, plus an SDK to build your own agent apps",
