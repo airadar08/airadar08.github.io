@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "RAG Evaluation Metrics cheatsheet",
+  "summary": "How to tell if your RAG app actually works",
+  "link": "cheatsheets/#rag-evaluation-metrics",
+  "img": "cheatsheets/img/rag-evaluation-metrics.jpg",
+  "id": "2026-12-11-cheatsheet-rag-evaluation-metrics",
+  "date": "2026-12-11T19:52:31+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: tt-a1i/archify",
   "summary": "An agent skill that turns ideas, plans or codebases into interactive diagrams",
