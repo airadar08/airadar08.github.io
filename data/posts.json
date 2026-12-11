@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: unslothai/unsloth",
+  "summary": "A local desktop app to run and fine-tune LLMs and diffusion models",
+  "points": [
+   "Runs and trains LLMs, GGUF, MLX and diffusion",
+   "Fine-tunes 2x faster with 70% less VRAM",
+   "OpenAI-compatible API for local models"
+  ],
+  "link": "repos/#unslothai-unsloth",
+  "source": "https://github.com/unslothai/unsloth",
+  "img": "repos/img/unslothai-unsloth.jpg",
+  "x_url": "",
+  "id": "2026-12-11-repo-unslothai-unsloth",
+  "date": "2026-12-11T12:42:09+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "GEO: AI Search Optimization cheatsheet",
   "summary": "Get your content cited in AI answers",

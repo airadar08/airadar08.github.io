@@ -1,5 +1,24 @@
 [
  {
+  "slug": "unslothai-unsloth",
+  "repo": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "tagline": "A local desktop app to run and fine-tune LLMs and diffusion models",
+  "stars": "83.2k",
+  "trend": "+2.5k",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "Runs and trains LLMs, GGUF, MLX and diffusion",
+   "Fine-tunes 2x faster with 70% less VRAM",
+   "OpenAI-compatible API for local models"
+  ],
+  "read": "One of the easiest ways to fine-tune open models on your own hardware.",
+  "img": "repos/img/unslothai-unsloth.jpg",
+  "date": "2026-12-11",
+  "post": ""
+ },
+ {
   "slug": "andrewyng-openworker",
   "repo": "andrewyng/openworker",
   "url": "https://github.com/andrewyng/openworker",
