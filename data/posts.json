@@ -1,6 +1,22 @@
 [
  {
   "type": "Repo",
+  "title": "Trending AI repo: tt-a1i/archify",
+  "summary": "An agent skill that turns ideas, plans or codebases into interactive diagrams",
+  "points": [
+   "10 diagram types as one shareable HTML file",
+   "One-page answers with cited sources",
+   "PR walkthroughs marked on the diagram"
+  ],
+  "link": "repos/#tt-a1i-archify",
+  "source": "https://github.com/tt-a1i/archify",
+  "img": "repos/img/tt-a1i-archify.jpg",
+  "x_url": "",
+  "id": "2026-12-11-repo-tt-a1i-archify",
+  "date": "2026-12-11T13:17:17+05:30"
+ },
+ {
+  "type": "Repo",
   "title": "Trending AI repo: unslothai/unsloth",
   "summary": "A local desktop app to run and fine-tune LLMs and diffusion models",
   "points": [

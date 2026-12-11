@@ -1,5 +1,24 @@
 [
  {
+  "slug": "tt-a1i-archify",
+  "repo": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "tagline": "An agent skill that turns ideas, plans or codebases into interactive diagrams",
+  "stars": "107.6k",
+  "trend": "+4,584",
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "what": [
+   "10 diagram types as one shareable HTML file",
+   "One-page answers with cited sources",
+   "PR walkthroughs marked on the diagram"
+  ],
+  "read": "A handy visual layer for coding agents; output is plain HTML you can share",
+  "img": "repos/img/tt-a1i-archify.jpg",
+  "date": "2026-12-11",
+  "post": ""
+ },
+ {
   "slug": "unslothai-unsloth",
   "repo": "unslothai/unsloth",
   "url": "https://github.com/unslothai/unsloth",
