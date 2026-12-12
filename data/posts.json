@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: langbot-app/LangBot",
+  "summary": "Open-source platform that puts AI agents into chat apps like Slack and Discord.",
+  "points": [
+   "Bots for Discord, Telegram, Slack, LINE, WeChat",
+   "Works with OpenAI, Claude, Gemini, DeepSeek, Ollama",
+   "Workflows, knowledge base, plugins and MCP tools"
+  ],
+  "link": "repos/#langbot-app-langbot",
+  "source": "https://github.com/langbot-app/LangBot",
+  "img": "repos/img/langbot-app-langbot.jpg",
+  "x_url": "",
+  "id": "2026-12-12-repo-langbot-app-langbot",
+  "date": "2026-12-12T18:17:56+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Classification Metrics cheatsheet",
   "summary": "Precision, recall, F1 and AUC in plain words",

@@ -1,5 +1,24 @@
 [
  {
+  "slug": "langbot-app-langbot",
+  "repo": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "tagline": "Open-source platform that puts AI agents into chat apps like Slack and Discord.",
+  "stars": "23.5k",
+  "trend": "+3.3k",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "Bots for Discord, Telegram, Slack, LINE, WeChat",
+   "Works with OpenAI, Claude, Gemini, DeepSeek, Ollama",
+   "Workflows, knowledge base, plugins and MCP tools"
+  ],
+  "read": "A practical self-hosted way to run one AI bot across many chat apps.",
+  "img": "repos/img/langbot-app-langbot.jpg",
+  "date": "2026-12-12",
+  "post": ""
+ },
+ {
   "slug": "tt-a1i-archify",
   "repo": "tt-a1i/archify",
   "url": "https://github.com/tt-a1i/archify",
