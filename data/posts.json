@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Regression Metrics cheatsheet",
+  "summary": "How to score models that predict numbers",
+  "link": "cheatsheets/#regression-metrics",
+  "img": "cheatsheets/img/regression-metrics.jpg",
+  "id": "2026-12-12-cheatsheet-regression-metrics",
+  "date": "2026-12-12T21:59:27+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: langbot-app/LangBot",
   "summary": "AI agents for Slack, Discord, Telegram and WeChat. Why it matters: one self-hosted bot for every chat app.",
