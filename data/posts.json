@@ -2,18 +2,49 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: langbot-app/LangBot",
-  "summary": "Open-source platform that puts AI agents into chat apps like Slack and Discord.",
+  "summary": "AI agents for Slack, Discord, Telegram and WeChat. Why it matters: one self-hosted bot for every chat app.",
   "points": [
-   "Bots for Discord, Telegram, Slack, LINE, WeChat",
-   "Works with OpenAI, Claude, Gemini, DeepSeek, Ollama",
-   "Workflows, knowledge base, plugins and MCP tools"
+   "★ 23.5k stars, +3.3k this week",
+   "Claude, GPT, Gemini or Ollama",
+   "Workflows, knowledge base, MCP"
   ],
   "link": "repos/#langbot-app-langbot",
   "source": "https://github.com/langbot-app/LangBot",
   "img": "repos/img/langbot-app-langbot.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2131733535413477524",
   "id": "2026-12-12-repo-langbot-app-langbot",
-  "date": "2026-12-12T18:17:56+05:30"
+  "date": "2026-12-12T18:20:55+05:30"
+ },
+ {
+  "type": "Fact",
+  "title": "In the 1980s, one AI program was estimated to save its maker $25M a year.",
+  "summary": "Why it matters: the rules paid off, then ballooned to 10,129 by 1989.",
+  "points": [
+   "DEC's XCON picked parts for VAX computers",
+   "80,000 orders by 1986",
+   "95–98% accuracy"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2131726200628507132",
+  "date": "2026-12-12T17:51:46+05:30",
+  "link": "",
+  "source": "https://en.wikipedia.org/wiki/Xcon",
+  "img": "https://pbs.twimg.com/media/HZVplq_b0AAxc4u?format=jpg&name=small",
+  "id": "2026-12-12-fact-in-the-1980s-one-ai-program-was-estimated-to-save-its-maker-"
+ },
+ {
+  "type": "Fact",
+  "title": "In 2023, an AI made the first change in over a decade to part of C++'s sorting library.",
+  "summary": "Takeaway: old code can hide speed.",
+  "points": [
+   "DeepMind's AlphaDev wrote it one CPU instruction at a time",
+   "Up to 70% faster on short lists, ~1.7% on huge ones"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2131695643811098668",
+  "date": "2026-12-12T15:50:21+05:30",
+  "link": "",
+  "source": "https://en.wikipedia.org/wiki/AlphaDev",
+  "img": "https://pbs.twimg.com/media/HZVN1b-akAA4T0p?format=jpg&name=small",
+  "id": "2026-12-12-fact-in-2023-an-ai-made-the-first-change-in-over-a-decade-to-part"
  },
  {
   "type": "Cheatsheet",
