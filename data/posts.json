@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Classification Metrics cheatsheet",
+  "summary": "Precision, recall, F1 and AUC in plain words",
+  "link": "cheatsheets/#classification-metrics",
+  "img": "cheatsheets/img/classification-metrics.jpg",
+  "id": "2026-12-12-cheatsheet-classification-metrics",
+  "date": "2026-12-12T15:40:22+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "RAG Evaluation Metrics cheatsheet",
   "summary": "How to tell if your RAG app actually works",
   "link": "cheatsheets/#rag-evaluation-metrics",
