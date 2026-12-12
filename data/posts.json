@@ -6,10 +6,29 @@
   "link": "cheatsheets/#classification-metrics",
   "img": "cheatsheets/img/classification-metrics.jpg",
   "id": "2026-12-12-cheatsheet-classification-metrics",
-  "date": "2026-12-12T15:40:22+05:30",
-  "x_url": "",
+  "date": "2026-12-12T15:44:00+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2131694046989128114",
   "source": "",
-  "points": []
+  "points": [
+   "The confusion matrix: TP, FP, FN, TN in one grid",
+   "Precision, recall, F1 and accuracy formulas",
+   "When to favour each, plus ROC-AUC vs PR-AUC"
+  ]
+ },
+ {
+  "type": "Fact",
+  "title": "By 1995, one military planning tool had reportedly repaid 30 years of DARPA's AI research funding.",
+  "summary": "Takeaway: unglamorous logistics can be where AI pays off.",
+  "points": [
+   "It's called DART",
+   "It scheduled troop and supply moves for the Gulf War"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2131693805548298734",
+  "date": "2026-12-12T15:43:02+05:30",
+  "link": "",
+  "source": "https://t.co/XIu0Y5sMRj",
+  "img": "https://pbs.twimg.com/media/HZVMLCWbYAEx895?format=jpg&name=small",
+  "id": "2026-12-12-fact-by-1995-one-military-planning-tool-had-reportedly-repaid-30-"
  },
  {
   "type": "Cheatsheet",
@@ -42,18 +61,18 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: unslothai/unsloth",
-  "summary": "A local desktop app to run and fine-tune LLMs and diffusion models",
+  "summary": "A desktop app to run and fine-tune LLMs locally. Why it matters: fine-tune on your own GPU.",
   "points": [
-   "Runs and trains LLMs, GGUF, MLX and diffusion",
-   "Fine-tunes 2x faster with 70% less VRAM",
-   "OpenAI-compatible API for local models"
+   "★ 83.2k stars, +2.5k this week",
+   "Fine-tunes 2x faster, 70% less VRAM",
+   "Works with Claude Code, Codex, MCP"
   ],
   "link": "repos/#unslothai-unsloth",
   "source": "https://github.com/unslothai/unsloth",
   "img": "repos/img/unslothai-unsloth.jpg",
   "x_url": "https://x.com/ai_radar_/status/2131286604371431580",
   "id": "2026-12-11-repo-unslothai-unsloth",
-  "date": "2026-12-11T12:42:09+05:30"
+  "date": "2026-12-11T12:44:58+05:30"
  },
  {
   "type": "Cheatsheet",
