@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: jundot/omlx",
+  "summary": "LLM inference server for Apple Silicon Macs, run from the menu bar",
+  "points": [
+   "Continuous batching for local LLMs on Mac",
+   "KV cache kept in RAM, spilled to SSD",
+   "OpenAI-compatible API at localhost:8000"
+  ],
+  "link": "repos/#jundot-omlx",
+  "source": "https://github.com/jundot/omlx",
+  "img": "repos/img/jundot-omlx.jpg",
+  "x_url": "",
+  "id": "2026-12-13-repo-jundot-omlx",
+  "date": "2026-12-13T13:18:06+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Regression Metrics cheatsheet",
   "summary": "How to score models that predict numbers",

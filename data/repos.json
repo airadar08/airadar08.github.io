@@ -1,5 +1,24 @@
 [
  {
+  "slug": "jundot-omlx",
+  "repo": "jundot/omlx",
+  "url": "https://github.com/jundot/omlx",
+  "tagline": "LLM inference server for Apple Silicon Macs, run from the menu bar",
+  "stars": "25.6k",
+  "trend": "+1,245",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "Continuous batching for local LLMs on Mac",
+   "KV cache kept in RAM, spilled to SSD",
+   "OpenAI-compatible API at localhost:8000"
+  ],
+  "read": "Makes long local chats on a Mac practical by reusing cached context",
+  "img": "repos/img/jundot-omlx.jpg",
+  "date": "2026-12-13",
+  "post": ""
+ },
+ {
   "slug": "langbot-app-langbot",
   "repo": "langbot-app/LangBot",
   "url": "https://github.com/langbot-app/LangBot",
