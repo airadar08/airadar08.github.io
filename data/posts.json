@@ -2,18 +2,34 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: NousResearch/hermes-agent",
-  "summary": "Open-source AI agent that remembers you and writes its own skills as it works",
+  "summary": "An AI agent that learns new skills as it works. Why it matters: your agent improves with use.",
   "points": [
-   "Keeps memory and searches its past chats",
-   "Chat from Telegram, Discord, Slack or WhatsApp",
-   "Built-in scheduler for unattended jobs"
+   "★ 273.8k stars, +4.2k this week",
+   "Remembers past chats",
+   "Works via Telegram or Slack"
   ],
   "link": "repos/#nousresearch-hermes-agent",
   "source": "https://github.com/NousResearch/hermes-agent",
   "img": "repos/img/nousresearch-hermes-agent.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2133546061902082235",
   "id": "2026-12-17-repo-nousresearch-hermes-agent",
-  "date": "2026-12-17T18:21:55+05:30"
+  "date": "2026-12-17T18:23:15+05:30"
+ },
+ {
+  "type": "News",
+  "title": "Amazon and Microsoft are joining the White House's voluntary AI safety accord, making it eight firms.",
+  "summary": "Why it matters: it isn't legally binding, so follow-through counts.",
+  "points": [
+   "Internal safety teams",
+   "Outside audits",
+   "Board oversight"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2133538609185906976",
+  "date": "2026-12-17T17:53:38+05:30",
+  "link": "",
+  "source": "https://cnbcafrica.com/2026/microsoft-and-amazon-join-trumps-voluntary-ai-safety-pact",
+  "img": "https://pbs.twimg.com/media/HZvZ_3gaMAAGmv6?format=jpg&name=small",
+  "id": "2026-12-17-news-amazon-and-microsoft-are-joining-the-white-house-s-voluntary"
  },
  {
   "type": "Cheatsheet",
