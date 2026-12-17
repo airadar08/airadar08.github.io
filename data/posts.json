@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: NousResearch/hermes-agent",
+  "summary": "Open-source AI agent that remembers you and writes its own skills as it works",
+  "points": [
+   "Keeps memory and searches its past chats",
+   "Chat from Telegram, Discord, Slack or WhatsApp",
+   "Built-in scheduler for unattended jobs"
+  ],
+  "link": "repos/#nousresearch-hermes-agent",
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "img": "repos/img/nousresearch-hermes-agent.jpg",
+  "x_url": "",
+  "id": "2026-12-17-repo-nousresearch-hermes-agent",
+  "date": "2026-12-17T18:21:55+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Overfitting vs Underfitting cheatsheet",
   "summary": "Spot which one your model has, then fix it",

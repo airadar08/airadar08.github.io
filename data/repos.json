@@ -1,5 +1,24 @@
 [
  {
+  "slug": "nousresearch-hermes-agent",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "tagline": "Open-source AI agent that remembers you and writes its own skills as it works",
+  "stars": "273.8k",
+  "trend": "+4,237",
+  "language": "Python",
+  "license": "MIT",
+  "what": [
+   "Keeps memory and searches its past chats",
+   "Chat from Telegram, Discord, Slack or WhatsApp",
+   "Built-in scheduler for unattended jobs"
+  ],
+  "read": "A capable always-on agent, but it runs commands, so isolate it and keep approvals on.",
+  "img": "repos/img/nousresearch-hermes-agent.jpg",
+  "date": "2026-12-17",
+  "post": ""
+ },
+ {
   "slug": "jundot-omlx",
   "repo": "jundot/omlx",
   "url": "https://github.com/jundot/omlx",
