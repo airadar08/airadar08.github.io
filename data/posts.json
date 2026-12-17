@@ -6,10 +6,45 @@
   "link": "cheatsheets/#overfitting-vs-underfitting",
   "img": "cheatsheets/img/overfitting-vs-underfitting.jpg",
   "id": "2026-12-17-cheatsheet-overfitting-vs-underfitting",
-  "date": "2026-12-17T17:45:24+05:30",
-  "x_url": "",
+  "date": "2026-12-17T17:47:56+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2133537174712942659",
   "source": "",
-  "points": []
+  "points": [
+   "Tell them apart from training and validation error",
+   "4 fixes for overfitting, from more data to early stopping",
+   "4 fixes for underfitting"
+  ]
+ },
+ {
+  "type": "News",
+  "title": "Dutch privacy watchdog logged 500+ cyberattack data breaches in one week.",
+  "summary": "Why it matters: data you never collect can't be stolen.",
+  "points": [
+   "All of 2025 had nearly 2,500",
+   "It sees signs of AI in many attacks",
+   "One AI-agent hit took data of ~3M"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2133536949965349098",
+  "date": "2026-12-17T17:47:02+05:30",
+  "link": "",
+  "source": "https://nltimes.nl/2026/12/17/rising-ai-driven-cyberattacks-fuel-500-data-breaches-week-data-authority-says",
+  "img": "https://pbs.twimg.com/media/HZvYgvYakAApiNn?format=jpg&name=small",
+  "id": "2026-12-17-news-dutch-privacy-watchdog-logged-500-cyberattack-data-breaches-"
+ },
+ {
+  "type": "News",
+  "title": "Google unveiled Gemini Titanium, an AI built to find and fix security flaws.",
+  "summary": "Why it matters: defenders get AI bug hunters, but people still have to patch.",
+  "points": [
+   "Testers reported 100+ zero-days in 48 hours",
+   "Only vetted partners get it"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2133235733142061272",
+  "date": "2026-12-16T21:50:07+05:30",
+  "link": "",
+  "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "img": "https://pbs.twimg.com/media/HZrGi_EaQAQtuv8?format=jpg&name=small",
+  "id": "2026-12-16-news-google-unveiled-gemini-titanium-an-ai-built-to-find-and-fix-"
  },
  {
   "type": "Repo",
@@ -38,6 +73,21 @@
   "x_url": "https://x.com/ai_radar_/status/2131789304850788793",
   "source": "",
   "points": []
+ },
+ {
+  "type": "News",
+  "title": "Huawei says it shipped over 1 million Ascend AI computing products in 2026, beating its own forecast.",
+  "summary": "Why it matters: China's AI compute is scaling despite US curbs.",
+  "points": [
+   "It expects 10x Ascend sales growth in 5 years",
+   "Biggest limit: not enough supply"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2131786908095463764",
+  "date": "2026-12-12T21:53:00+05:30",
+  "link": "",
+  "source": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+  "img": "https://pbs.twimg.com/media/HZWg1seaIAAruqp?format=jpg&name=small",
+  "id": "2026-12-12-news-huawei-says-it-shipped-over-1-million-ascend-ai-computing-pr"
  },
  {
   "type": "Repo",
@@ -200,6 +250,22 @@
   "x_url": "",
   "id": "2026-12-10-repo-andrewyng-openworker",
   "date": "2026-12-10T00:44:55+05:30"
+ },
+ {
+  "type": "Fact",
+  "title": "In 1999, Sony's first AIBO robot dog sold out online in 20 minutes.",
+  "summary": "Why it matters: people paid for AI pets before chatbots.",
+  "points": [
+   "US$2,500 (250,000 yen)",
+   "Only 5,000 units: 3,000 Japan, 2,000 US",
+   "AIBO = Artificial Intelligence RoBOt"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2130547789327376512",
+  "date": "2026-12-09T11:49:11+05:30",
+  "link": "",
+  "source": "https://en.wikipedia.org/wiki/AIBO",
+  "img": "https://pbs.twimg.com/media/HZE55TJboAAH2IO?format=jpg&name=small",
+  "id": "2026-12-09-fact-in-1999-sony-s-first-aibo-robot-dog-sold-out-online-in-20-mi"
  },
  {
   "type": "Cheatsheet",
