@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Data Leakage Explained cheatsheet",
+  "summary": "Why a model aces tests, then fails in real use",
+  "link": "cheatsheets/#data-leakage-explained",
+  "img": "cheatsheets/img/data-leakage-explained.jpg",
+  "id": "2026-12-17-cheatsheet-data-leakage-explained",
+  "date": "2026-12-17T21:11:01+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: NousResearch/hermes-agent",
   "summary": "An AI agent that learns new skills as it works. Why it matters: your agent improves with use.",
