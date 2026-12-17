@@ -6,10 +6,14 @@
   "link": "cheatsheets/#data-leakage-explained",
   "img": "cheatsheets/img/data-leakage-explained.jpg",
   "id": "2026-12-17-cheatsheet-data-leakage-explained",
-  "date": "2026-12-17T21:11:01+05:30",
-  "x_url": "",
+  "date": "2026-12-17T21:12:47+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2133588725808734640",
   "source": "",
-  "points": []
+  "points": [
+   "5 ways test data sneaks into training",
+   "4 steps to prevent it, starting with \"split first\"",
+   "Proof: random data scoring 0.76 instead of 0.50"
+  ]
  },
  {
   "type": "Repo",
