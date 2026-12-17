@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Overfitting vs Underfitting cheatsheet",
+  "summary": "Spot which one your model has, then fix it",
+  "link": "cheatsheets/#overfitting-vs-underfitting",
+  "img": "cheatsheets/img/overfitting-vs-underfitting.jpg",
+  "id": "2026-12-17-cheatsheet-overfitting-vs-underfitting",
+  "date": "2026-12-17T17:45:24+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: jundot/omlx",
   "summary": "LLM inference server for Apple Silicon Macs, run from the menu bar",
