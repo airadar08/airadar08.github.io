@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Cross-Validation Explained cheatsheet",
+  "summary": "Test a model on every slice of your data",
+  "link": "cheatsheets/#cross-validation-explained",
+  "img": "cheatsheets/img/cross-validation-explained.jpg",
+  "id": "2026-12-18-cheatsheet-cross-validation-explained",
+  "date": "2026-12-18T20:12:15+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: jesdga95/basalt",
   "summary": "A local LLM inference engine tuned for NVIDIA Blackwell GPUs",
