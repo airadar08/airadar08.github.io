@@ -1,5 +1,24 @@
 [
  {
+  "slug": "jesdga95-basalt",
+  "repo": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "tagline": "A local LLM inference engine tuned for NVIDIA Blackwell GPUs",
+  "stars": "8.2k",
+  "trend": "+2,461",
+  "language": "C++",
+  "license": "MIT",
+  "what": [
+   "Runs open models on one Blackwell GPU",
+   "Keeps MoE experts that don't fit VRAM in RAM",
+   "Server speaks the OpenAI and Anthropic APIs"
+  ],
+  "read": "Fast-moving and Blackwell only; great if you own the hardware",
+  "img": "repos/img/jesdga95-basalt.jpg",
+  "date": "2026-12-18",
+  "post": ""
+ },
+ {
   "slug": "nousresearch-hermes-agent",
   "repo": "NousResearch/hermes-agent",
   "url": "https://github.com/NousResearch/hermes-agent",

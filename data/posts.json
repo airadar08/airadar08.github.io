@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: jesdga95/basalt",
+  "summary": "A local LLM inference engine tuned for NVIDIA Blackwell GPUs",
+  "points": [
+   "Runs open models on one Blackwell GPU",
+   "Keeps MoE experts that don't fit VRAM in RAM",
+   "Server speaks the OpenAI and Anthropic APIs"
+  ],
+  "link": "repos/#jesdga95-basalt",
+  "source": "https://github.com/jesdga95/basalt",
+  "img": "repos/img/jesdga95-basalt.jpg",
+  "x_url": "",
+  "id": "2026-12-18-repo-jesdga95-basalt",
+  "date": "2026-12-18T19:21:04+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Data Leakage Explained cheatsheet",
   "summary": "Why a model aces tests, then fails in real use",
