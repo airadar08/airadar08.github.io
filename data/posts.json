@@ -6,10 +6,14 @@
   "link": "cheatsheets/#cross-validation-explained",
   "img": "cheatsheets/img/cross-validation-explained.jpg",
   "id": "2026-12-18-cheatsheet-cross-validation-explained",
-  "date": "2026-12-18T20:12:15+05:30",
-  "x_url": "",
+  "date": "2026-12-18T20:14:11+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2133936370070794640",
   "source": "",
-  "points": []
+  "points": [
+   "How k-fold works in 4 steps",
+   "KFold, Stratified, Group or TimeSeries: which splitter to pick",
+   "How to avoid leakage and read the fold scores"
+  ]
  },
  {
   "type": "Repo",
@@ -26,6 +30,38 @@
   "x_url": "",
   "id": "2026-12-18-repo-jesdga95-basalt",
   "date": "2026-12-18T19:21:04+05:30"
+ },
+ {
+  "type": "News",
+  "title": "Claude can now type what you say into almost any desktop app.",
+  "summary": "Why it matters: voice is becoming a way to work, not just chat.",
+  "points": [
+   "Quick write (beta): hold a shortcut and speak",
+   "Voice mode: 50 languages, up from 15",
+   "Dictation: 60, up from 23"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2133636494783037724",
+  "date": "2026-12-18T00:22:36+05:30",
+  "link": "",
+  "source": "https://claude.com/resources/articles/talk-instead-of-type",
+  "img": "https://pbs.twimg.com/media/HZwzCYpbIAEQvnU?format=jpg&name=small",
+  "id": "2026-12-18-news-claude-can-now-type-what-you-say-into-almost-any-desktop-app"
+ },
+ {
+  "type": "Fact",
+  "title": "typing those CAPTCHA words once helped digitize old newspapers and books.",
+  "summary": "Takeaway: tiny clicks can fix what machines miss.",
+  "points": [
+   "reCAPTCHA served words software couldn't read",
+   "440M+ deciphered in year one",
+   "99.1% word accuracy in tests"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2133588959204872210",
+  "date": "2026-12-17T21:13:42+05:30",
+  "link": "",
+  "source": "https://en.wikipedia.org/wiki/ReCAPTCHA",
+  "img": "https://pbs.twimg.com/media/HZwHtIhbcAAlwhC?format=jpg&name=small",
+  "id": "2026-12-17-fact-typing-those-captcha-words-once-helped-digitize-old-newspape"
  },
  {
   "type": "Cheatsheet",
