@@ -2,18 +2,33 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: google-gemini/gemini-skills",
-  "summary": "Agent skills that teach coding assistants the current Gemini API and SDKs",
+  "summary": "Skills that teach coding agents the current Gemini API. Why it matters: 87-96% correct API code in their evals.",
   "points": [
-   "6 skills: API dev, CLI, RAG, Live, video, worlds",
-   "Fills the gap in a model's out-of-date API knowledge",
-   "Installs in Claude Code, Codex, Cursor, Antigravity"
+   "★ 6.8k stars, +1,173 this week",
+   "6 skills for Claude Code, Codex, Cursor"
   ],
   "link": "repos/#google-gemini-gemini-skills",
   "source": "https://github.com/google-gemini/gemini-skills",
   "img": "repos/img/google-gemini-gemini-skills.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2134277265056010266",
   "id": "2026-12-19-repo-google-gemini-gemini-skills",
-  "date": "2026-12-19T18:45:09+05:30"
+  "date": "2026-12-19T18:48:47+05:30"
+ },
+ {
+  "type": "Fact",
+  "title": "a 3D-printed turtle once fooled an image classifier into calling it a rifle.",
+  "summary": "Why it matters: real objects can fool vision AI.",
+  "points": [
+   "Built by researchers in 2017",
+   "Misread from any viewing angle",
+   "Cheap 3D printing was enough"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2134275628728008713",
+  "date": "2026-12-19T18:42:17+05:30",
+  "link": "",
+  "source": "https://t.co/0hOhLntq80",
+  "img": "https://pbs.twimg.com/media/HZ54TxtacAA3WYy?format=jpg&name=small",
+  "id": "2026-12-19-fact-a-3d-printed-turtle-once-fooled-an-image-classifier-into-cal"
  },
  {
   "type": "Cheatsheet",
@@ -22,10 +37,14 @@
   "link": "cheatsheets/#gradient-descent-explained",
   "img": "cheatsheets/img/gradient-descent-explained.jpg",
   "id": "2026-12-19-cheatsheet-gradient-descent-explained",
-  "date": "2026-12-19T12:00:00+05:30",
+  "date": "2026-12-19T12:03:07+05:30",
   "x_url": "https://x.com/ai_radar_/status/2134175176229351877",
   "source": "",
-  "points": []
+  "points": [
+   "The 4-step loop every model trains with",
+   "Batch, stochastic or mini-batch: when to use each",
+   "Picking a learning rate + Momentum, Adam, AdamW"
+  ]
  },
  {
   "type": "Cheatsheet",
