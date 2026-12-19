@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Gradient Descent Explained cheatsheet",
+  "summary": "How models learn, one small step at a time",
+  "link": "cheatsheets/#gradient-descent-explained",
+  "img": "cheatsheets/img/gradient-descent-explained.jpg",
+  "id": "2026-12-19-cheatsheet-gradient-descent-explained",
+  "date": "2026-12-19T12:00:00+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Cross-Validation Explained cheatsheet",
   "summary": "Test a model on every slice of your data",
   "link": "cheatsheets/#cross-validation-explained",
