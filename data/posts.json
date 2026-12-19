@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Activation Functions Explained cheatsheet",
+  "summary": "The small math step that lets networks learn curves",
+  "link": "cheatsheets/#activation-functions-explained",
+  "img": "cheatsheets/img/activation-functions-explained.jpg",
+  "id": "2026-12-19-cheatsheet-activation-functions-explained",
+  "date": "2026-12-19T20:11:52+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: google-gemini/gemini-skills",
   "summary": "Skills that teach coding agents the current Gemini API. Why it matters: 87-96% correct API code in their evals.",
