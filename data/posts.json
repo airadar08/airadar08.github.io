@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: google-gemini/gemini-skills",
+  "summary": "Agent skills that teach coding assistants the current Gemini API and SDKs",
+  "points": [
+   "6 skills: API dev, CLI, RAG, Live, video, worlds",
+   "Fills the gap in a model's out-of-date API knowledge",
+   "Installs in Claude Code, Codex, Cursor, Antigravity"
+  ],
+  "link": "repos/#google-gemini-gemini-skills",
+  "source": "https://github.com/google-gemini/gemini-skills",
+  "img": "repos/img/google-gemini-gemini-skills.jpg",
+  "x_url": "",
+  "id": "2026-12-19-repo-google-gemini-gemini-skills",
+  "date": "2026-12-19T18:45:09+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Gradient Descent Explained cheatsheet",
   "summary": "How models learn, one small step at a time",

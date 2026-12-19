@@ -1,5 +1,24 @@
 [
  {
+  "slug": "google-gemini-gemini-skills",
+  "repo": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "tagline": "Agent skills that teach coding assistants the current Gemini API and SDKs",
+  "stars": "6.8k",
+  "trend": "+1,173",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "6 skills: API dev, CLI, RAG, Live, video, worlds",
+   "Fills the gap in a model's out-of-date API knowledge",
+   "Installs in Claude Code, Codex, Cursor, Antigravity"
+  ],
+  "read": "Small fix with big effect: correct API code rose to 87-96% in their evals",
+  "img": "repos/img/google-gemini-gemini-skills.jpg",
+  "date": "2026-12-19",
+  "post": ""
+ },
+ {
   "slug": "jesdga95-basalt",
   "repo": "jesdga95/basalt",
   "url": "https://github.com/jesdga95/basalt",
