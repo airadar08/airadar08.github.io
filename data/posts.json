@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Loss Functions Explained cheatsheet",
+  "summary": "How a model measures how wrong it is",
+  "link": "cheatsheets/#loss-functions-explained",
+  "img": "cheatsheets/img/loss-functions-explained.jpg",
+  "id": "2026-12-20-cheatsheet-loss-functions-explained",
+  "date": "2026-12-20T11:11:57+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Activation Functions Explained cheatsheet",
   "summary": "The small math step that lets networks learn curves",
   "link": "cheatsheets/#activation-functions-explained",
