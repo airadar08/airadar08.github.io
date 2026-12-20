@@ -1,5 +1,22 @@
 [
  {
+  "type": "Prompt pack",
+  "title": "FREE: 40 AI prompts for content creators",
+  "summary": "40 copy-paste AI prompts to find ideas, write hooks and scripts, repurpose posts, plan a content calendar, read your analytics and work with brands.",
+  "points": [
+   "Ideas & research",
+   "Hooks & titles",
+   "Scripts & writing",
+   "Repurposing"
+  ],
+  "link": "prompt-packs/ai-prompts-for-content-creators/",
+  "img": "prompt-packs/ai-prompts-for-content-creators/cover.jpg",
+  "x_url": "",
+  "id": "pack-ai-prompts-for-content-creators",
+  "date": "2026-12-20T16:12:20+05:30",
+  "source": ""
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: Leonxlnx/cinetic",
   "summary": "A motion design skill that lets your coding agent make launch films from code",
