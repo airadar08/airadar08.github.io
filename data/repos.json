@@ -1,5 +1,24 @@
 [
  {
+  "slug": "leonxlnx-cinetic",
+  "repo": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "tagline": "A motion design skill that lets your coding agent make launch films from code",
+  "stars": "5.7k",
+  "trend": "+1,319",
+  "language": "TypeScript",
+  "license": "MIT",
+  "what": [
+   "Writes the script and animates the artwork",
+   "Cuts the film to music and checks the export",
+   "Hands you the film plus editable source"
+  ],
+  "read": "Promising for product teams; needs Python, FFmpeg and a clear brief",
+  "img": "repos/img/leonxlnx-cinetic.jpg",
+  "date": "2026-12-20",
+  "post": ""
+ },
+ {
   "slug": "google-gemini-gemini-skills",
   "repo": "google-gemini/gemini-skills",
   "url": "https://github.com/google-gemini/gemini-skills",

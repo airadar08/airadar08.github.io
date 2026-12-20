@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: Leonxlnx/cinetic",
+  "summary": "A motion design skill that lets your coding agent make launch films from code",
+  "points": [
+   "Writes the script and animates the artwork",
+   "Cuts the film to music and checks the export",
+   "Hands you the film plus editable source"
+  ],
+  "link": "repos/#leonxlnx-cinetic",
+  "source": "https://github.com/Leonxlnx/cinetic",
+  "img": "repos/img/leonxlnx-cinetic.jpg",
+  "x_url": "",
+  "id": "2026-12-20-repo-leonxlnx-cinetic",
+  "date": "2026-12-20T13:17:46+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Loss Functions Explained cheatsheet",
   "summary": "How a model measures how wrong it is",
