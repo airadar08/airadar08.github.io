@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Regularization Explained cheatsheet",
+  "summary": "How to stop a model memorising its data",
+  "link": "cheatsheets/#regularization-explained",
+  "img": "cheatsheets/img/regularization-explained.jpg",
+  "id": "2026-12-21-cheatsheet-regularization-explained",
+  "date": "2026-12-21T11:12:07+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Prompt pack",
   "title": "FREE: 40 AI prompts for content creators",
   "summary": "40 copy-paste AI prompts to find ideas, write hooks and scripts, repurpose posts, plan a content calendar, read your analytics and work with brands.",
