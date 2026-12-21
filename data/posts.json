@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: fastrepl/anarlog",
+  "summary": "Open-source AI meeting notepad that keeps your notes on your own computer",
+  "points": [
+   "Records device audio, so no bot joins the call",
+   "Can transcribe on your device",
+   "Stores notes and transcripts in local SQLite"
+  ],
+  "link": "repos/#fastrepl-anarlog",
+  "source": "https://github.com/fastrepl/anarlog",
+  "img": "repos/img/fastrepl-anarlog.jpg",
+  "x_url": "",
+  "id": "2026-12-21-repo-fastrepl-anarlog",
+  "date": "2026-12-21T14:27:57+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Regularization Explained cheatsheet",
   "summary": "How to stop a model memorising its data",

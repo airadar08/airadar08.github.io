@@ -1,5 +1,24 @@
 [
  {
+  "slug": "fastrepl-anarlog",
+  "repo": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "tagline": "Open-source AI meeting notepad that keeps your notes on your own computer",
+  "stars": "12.1k",
+  "trend": "+533",
+  "language": "Rust",
+  "license": "MIT",
+  "what": [
+   "Records device audio, so no bot joins the call",
+   "Can transcribe on your device",
+   "Stores notes and transcripts in local SQLite"
+  ],
+  "read": "A strong open Granola alternative. Windows and Linux are still in beta.",
+  "img": "repos/img/fastrepl-anarlog.jpg",
+  "date": "2026-12-21",
+  "post": ""
+ },
+ {
   "slug": "leonxlnx-cinetic",
   "repo": "Leonxlnx/cinetic",
   "url": "https://github.com/Leonxlnx/cinetic",
