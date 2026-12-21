@@ -2,18 +2,18 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: fastrepl/anarlog",
-  "summary": "Open-source AI meeting notepad that keeps your notes on your own computer",
+  "summary": "An open-source AI meeting notepad that runs on your computer. Why it matters: private calls can stay private.",
   "points": [
-   "Records device audio, so no bot joins the call",
-   "Can transcribe on your device",
-   "Stores notes and transcripts in local SQLite"
+   "★ 12.1k stars, +533 today",
+   "No bot joins your call",
+   "Use local models or your own API key"
   ],
   "link": "repos/#fastrepl-anarlog",
   "source": "https://github.com/fastrepl/anarlog",
   "img": "repos/img/fastrepl-anarlog.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2134936782760464455",
   "id": "2026-12-21-repo-fastrepl-anarlog",
-  "date": "2026-12-21T14:27:57+05:30"
+  "date": "2026-12-21T14:29:28+05:30"
  },
  {
   "type": "Cheatsheet",
