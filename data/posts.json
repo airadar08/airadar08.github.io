@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Ensemble Methods Explained cheatsheet",
+  "summary": "How many models can beat one",
+  "link": "cheatsheets/#ensemble-methods-explained",
+  "img": "cheatsheets/img/ensemble-methods-explained.jpg",
+  "id": "2026-12-22-cheatsheet-ensemble-methods-explained",
+  "date": "2026-12-22T23:14:04+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: fastrepl/anarlog",
   "summary": "An open-source AI meeting notepad that runs on your computer. Why it matters: private calls can stay private.",
