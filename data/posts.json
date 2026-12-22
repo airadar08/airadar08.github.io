@@ -6,10 +6,14 @@
   "link": "cheatsheets/#ensemble-methods-explained",
   "img": "cheatsheets/img/ensemble-methods-explained.jpg",
   "id": "2026-12-22-cheatsheet-ensemble-methods-explained",
-  "date": "2026-12-22T23:14:04+05:30",
-  "x_url": "",
+  "date": "2026-12-22T23:16:57+05:30",
+  "x_url": "https://x.com/ai_radar_/status/2135431916006625304",
   "source": "",
-  "points": []
+  "points": [
+   "Bagging, boosting or stacking: how each one works",
+   "Random forest, AdaBoost and XGBoost in one line each",
+   "How to stack models without leaks in 4 steps"
+  ]
  },
  {
   "type": "Repo",
