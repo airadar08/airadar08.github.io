@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Hyperparameter Tuning Explained cheatsheet",
+  "summary": "Find the settings that make a model work",
+  "link": "cheatsheets/#hyperparameter-tuning-explained",
+  "img": "cheatsheets/img/hyperparameter-tuning-explained.jpg",
+  "id": "2026-12-23-cheatsheet-hyperparameter-tuning-explained",
+  "date": "2026-12-23T11:11:42+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Ensemble Methods Explained cheatsheet",
   "summary": "How many models can beat one",
   "link": "cheatsheets/#ensemble-methods-explained",
