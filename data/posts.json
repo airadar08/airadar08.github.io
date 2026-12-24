@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Backpropagation Explained cheatsheet",
+  "summary": "How neural networks learn from their mistakes",
+  "link": "cheatsheets/#backpropagation-explained",
+  "img": "cheatsheets/img/backpropagation-explained.jpg",
+  "id": "2026-12-24-cheatsheet-backpropagation-explained",
+  "date": "2026-12-24T23:28:20+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Hyperparameter Tuning Explained cheatsheet",
   "summary": "Find the settings that make a model work",
   "link": "cheatsheets/#hyperparameter-tuning-explained",
