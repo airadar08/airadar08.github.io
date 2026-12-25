@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: Bndrwe/bob",
+  "summary": "A 3D modeling, lighting and rendering engine built for AI agents",
+  "points": [
+   "Lets AI agents model, light and render 3D scenes",
+   "Ships as one 1.25 MB file",
+   "No dependencies to install"
+  ],
+  "link": "repos/#bndrwe-bob",
+  "source": "https://github.com/Bndrwe/bob",
+  "img": "repos/img/bndrwe-bob.jpg",
+  "x_url": "",
+  "id": "2026-12-25-repo-bndrwe-bob",
+  "date": "2026-12-25T14:26:35+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Clustering Explained cheatsheet",
   "summary": "Group data with no labels, and check the result",

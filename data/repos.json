@@ -1,5 +1,24 @@
 [
  {
+  "slug": "bndrwe-bob",
+  "repo": "Bndrwe/bob",
+  "url": "https://github.com/Bndrwe/bob",
+  "tagline": "A 3D modeling, lighting and rendering engine built for AI agents",
+  "stars": "3.9k",
+  "trend": "",
+  "language": "Python",
+  "license": "MIT",
+  "what": [
+   "Lets AI agents model, light and render 3D scenes",
+   "Ships as one 1.25 MB file",
+   "No dependencies to install"
+  ],
+  "read": "Tiny, dependency-free 3D engine aimed at agents; early, but fast-rising",
+  "img": "repos/img/bndrwe-bob.jpg",
+  "date": "2026-12-25",
+  "post": ""
+ },
+ {
   "slug": "fastrepl-anarlog",
   "repo": "fastrepl/anarlog",
   "url": "https://github.com/fastrepl/anarlog",
