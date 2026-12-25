@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Clustering Explained cheatsheet",
+  "summary": "Group data with no labels, and check the result",
+  "link": "cheatsheets/#clustering-explained",
+  "img": "cheatsheets/img/clustering-explained.jpg",
+  "id": "2026-12-25-cheatsheet-clustering-explained",
+  "date": "2026-12-25T11:39:30+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Backpropagation Explained cheatsheet",
   "summary": "How neural networks learn from their mistakes",
   "link": "cheatsheets/#backpropagation-explained",
