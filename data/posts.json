@@ -2,34 +2,33 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: NVIDIA/garak",
-  "summary": "An open-source scanner that probes LLMs and AI apps for weaknesses",
+  "summary": "A free scanner that tries to break LLMs and AI apps. Why it matters: red-team your bot before users do.",
   "points": [
-   "190+ probes: jailbreaks, prompt injection, leaks",
-   "Detectors score each reply for the failure",
-   "Runs on bare models or full apps with tools"
+   "190+ probes: jailbreaks, injection, leaks",
+   "Local models, APIs, full apps",
+   "★ 13.3k stars, +2,675 this week"
   ],
   "link": "repos/#nvidia-garak",
   "source": "https://github.com/NVIDIA/garak",
   "img": "repos/img/nvidia-garak.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2136750220176396570",
   "id": "2026-12-26-repo-nvidia-garak",
-  "date": "2026-12-26T14:32:00+05:30"
+  "date": "2026-12-26T14:35:26+05:30"
  },
  {
   "type": "Repo",
   "title": "Trending AI repo: Bndrwe/bob",
-  "summary": "A 3D modeling, lighting and rendering engine built for AI agents",
+  "summary": "A 3D modeling, lighting and rendering engine for AI agents. Why it matters: agents get a 3D tool small enough to drop into any workflow.",
   "points": [
-   "Lets AI agents model, light and render 3D scenes",
-   "Ships as one 1.25 MB file",
-   "No dependencies to install"
+   "One 1.25 MB file, no dependencies, MIT",
+   "★ 3.9k stars since launch on Dec 18"
   ],
   "link": "repos/#bndrwe-bob",
   "source": "https://github.com/Bndrwe/bob",
   "img": "repos/img/bndrwe-bob.jpg",
   "x_url": "https://x.com/ai_radar_/status/2136386358361084283",
   "id": "2026-12-25-repo-bndrwe-bob",
-  "date": "2026-12-25T14:26:35+05:30"
+  "date": "2026-12-25T14:29:34+05:30"
  },
  {
   "type": "Cheatsheet",
@@ -38,10 +37,14 @@
   "link": "cheatsheets/#clustering-explained",
   "img": "cheatsheets/img/clustering-explained.jpg",
   "id": "2026-12-25-cheatsheet-clustering-explained",
-  "date": "2026-12-25T11:39:30+05:30",
+  "date": "2026-12-25T11:42:49+05:30",
   "x_url": "https://x.com/ai_radar_/status/2136344393774973120",
   "source": "",
-  "points": []
+  "points": [
+   "What clustering does, and why you scale features first",
+   "K-means vs DBSCAN vs hierarchical vs Gaussian mixture",
+   "How to check clusters: silhouette, Davies-Bouldin, elbow"
+  ]
  },
  {
   "type": "Cheatsheet",
@@ -62,10 +65,14 @@
   "link": "cheatsheets/#hyperparameter-tuning-explained",
   "img": "cheatsheets/img/hyperparameter-tuning-explained.jpg",
   "id": "2026-12-23-cheatsheet-hyperparameter-tuning-explained",
-  "date": "2026-12-23T11:11:42+05:30",
+  "date": "2026-12-23T11:14:42+05:30",
   "x_url": "https://x.com/ai_radar_/status/2135612542626230757",
   "source": "",
-  "points": []
+  "points": [
+   "Parameters vs hyperparameters, search space, trials",
+   "Grid vs random vs Bayesian vs Hyperband",
+   "5 steps to tune a model without touching the test set"
+  ]
  },
  {
   "type": "Cheatsheet",
