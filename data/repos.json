@@ -1,5 +1,24 @@
 [
  {
+  "slug": "nvidia-garak",
+  "repo": "NVIDIA/garak",
+  "url": "https://github.com/NVIDIA/garak",
+  "tagline": "An open-source scanner that probes LLMs and AI apps for weaknesses",
+  "stars": "13.3k",
+  "trend": "+2,675",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "190+ probes: jailbreaks, prompt injection, leaks",
+   "Detectors score each reply for the failure",
+   "Runs on bare models or full apps with tools"
+  ],
+  "read": "Think nmap for LLMs: a free, mature way to stress-test AI apps",
+  "img": "repos/img/nvidia-garak.jpg",
+  "date": "2026-12-26",
+  "post": ""
+ },
+ {
   "slug": "bndrwe-bob",
   "repo": "Bndrwe/bob",
   "url": "https://github.com/Bndrwe/bob",

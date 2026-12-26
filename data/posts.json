@@ -1,6 +1,22 @@
 [
  {
   "type": "Repo",
+  "title": "Trending AI repo: NVIDIA/garak",
+  "summary": "An open-source scanner that probes LLMs and AI apps for weaknesses",
+  "points": [
+   "190+ probes: jailbreaks, prompt injection, leaks",
+   "Detectors score each reply for the failure",
+   "Runs on bare models or full apps with tools"
+  ],
+  "link": "repos/#nvidia-garak",
+  "source": "https://github.com/NVIDIA/garak",
+  "img": "repos/img/nvidia-garak.jpg",
+  "x_url": "",
+  "id": "2026-12-26-repo-nvidia-garak",
+  "date": "2026-12-26T14:32:00+05:30"
+ },
+ {
+  "type": "Repo",
   "title": "Trending AI repo: Bndrwe/bob",
   "summary": "A 3D modeling, lighting and rendering engine built for AI agents",
   "points": [
