@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Dimensionality Reduction cheatsheet",
+  "summary": "Squeeze many features into a few that matter",
+  "link": "cheatsheets/#dimensionality-reduction",
+  "img": "cheatsheets/img/dimensionality-reduction.jpg",
+  "id": "2026-12-27-cheatsheet-dimensionality-reduction",
+  "date": "2026-12-27T20:12:03+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: google/GNM",
   "summary": "Open 3D human models that turn one photo or video into a 3D head. Why it matters: free, accurate 3D humans for avatars and AR.",
