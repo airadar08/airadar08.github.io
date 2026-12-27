@@ -1,5 +1,22 @@
 [
  {
+  "type": "Prompt pack",
+  "title": "FREE: 40 AI prompts for teachers",
+  "summary": "Ready-to-use AI prompts for lesson plans, explanations, quizzes, feedback, differentiation and parent emails.",
+  "points": [
+   "Lesson planning",
+   "Explaining & examples",
+   "Quizzes & assessment",
+   "Feedback & grading"
+  ],
+  "link": "prompt-packs/ai-prompts-for-teachers/",
+  "img": "prompt-packs/ai-prompts-for-teachers/cover.jpg",
+  "x_url": "",
+  "id": "pack-ai-prompts-for-teachers",
+  "date": "2026-12-27T17:17:00+05:30",
+  "source": ""
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: future-agi/future-agi",
   "summary": "Open-source platform to trace, score and test LLM agents. Why it matters: catch agent failures before users do.",
