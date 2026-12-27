@@ -1,5 +1,24 @@
 [
  {
+  "slug": "google-gnm",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "tagline": "Open 3D human models plus tools that turn a photo or video into a 3D head",
+  "stars": "10.4k",
+  "trend": "+7.8k",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "GNM Head: detailed 3D head with skin, eyes, teeth",
+   "GNM Body preview: full body, head and hands",
+   "Prediction: RGB image or video to 3D head mesh"
+  ],
+  "read": "A big open drop for 3D humans; Body is still a preview, Python 3.12+ needed",
+  "img": "repos/img/google-gnm.jpg",
+  "date": "2026-12-27",
+  "post": ""
+ },
+ {
   "slug": "future-agi-future-agi",
   "repo": "future-agi/future-agi",
   "url": "https://github.com/future-agi/future-agi",
