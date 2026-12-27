@@ -1,6 +1,22 @@
 [
  {
   "type": "Repo",
+  "title": "Trending AI repo: future-agi/future-agi",
+  "summary": "Open-source platform to trace, evaluate, simulate and improve LLM agents",
+  "points": [
+   "Traces every agent run step by step",
+   "Scores each run and says why it failed",
+   "Replays failures with simulated users"
+  ],
+  "link": "repos/#future-agi-future-agi",
+  "source": "https://github.com/future-agi/future-agi",
+  "img": "repos/img/future-agi-future-agi.jpg",
+  "x_url": "",
+  "id": "2026-12-27-repo-future-agi-future-agi",
+  "date": "2026-12-27T13:43:00+05:30"
+ },
+ {
+  "type": "Repo",
   "title": "Trending AI repo: NVIDIA/garak",
   "summary": "A free scanner that tries to break LLMs and AI apps. Why it matters: red-team your bot before users do.",
   "points": [

@@ -1,5 +1,24 @@
 [
  {
+  "slug": "future-agi-future-agi",
+  "repo": "future-agi/future-agi",
+  "url": "https://github.com/future-agi/future-agi",
+  "tagline": "Open-source platform to trace, evaluate, simulate and improve LLM agents",
+  "stars": "6.7k",
+  "trend": "+906",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "what": [
+   "Traces every agent run step by step",
+   "Scores each run and says why it failed",
+   "Replays failures with simulated users"
+  ],
+  "read": "Evals, tracing, simulation and a gateway in one self-hosted stack",
+  "img": "repos/img/future-agi-future-agi.jpg",
+  "date": "2026-12-27",
+  "post": ""
+ },
+ {
   "slug": "nvidia-garak",
   "repo": "NVIDIA/garak",
   "url": "https://github.com/NVIDIA/garak",
