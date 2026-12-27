@@ -2,18 +2,18 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: future-agi/future-agi",
-  "summary": "Open-source platform to trace, evaluate, simulate and improve LLM agents",
+  "summary": "Open-source platform to trace, score and test LLM agents. Why it matters: catch agent failures before users do.",
   "points": [
-   "Traces every agent run step by step",
-   "Scores each run and says why it failed",
-   "Replays failures with simulated users"
+   "★ 6.7k stars, +906 today",
+   "Evals, simulated users, guardrails",
+   "Self-hosted, Apache-2.0"
   ],
   "link": "repos/#future-agi-future-agi",
   "source": "https://github.com/future-agi/future-agi",
   "img": "repos/img/future-agi-future-agi.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2137100146907525324",
   "id": "2026-12-27-repo-future-agi-future-agi",
-  "date": "2026-12-27T13:43:00+05:30"
+  "date": "2026-12-27T13:45:55+05:30"
  },
  {
   "type": "Repo",
