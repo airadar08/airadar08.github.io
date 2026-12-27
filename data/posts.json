@@ -2,18 +2,18 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: google/GNM",
-  "summary": "Open 3D human models plus tools that turn a photo or video into a 3D head",
+  "summary": "Open 3D human models that turn one photo or video into a 3D head. Why it matters: free, accurate 3D humans for avatars and AR.",
   "points": [
-   "GNM Head: detailed 3D head with skin, eyes, teeth",
-   "GNM Body preview: full body, head and hands",
-   "Prediction: RGB image or video to 3D head mesh"
+   "★ 10.4k stars, +7.8k this week",
+   "Body preview added Dec 21",
+   "Apache-2.0, PyTorch/JAX/TF"
   ],
   "link": "repos/#google-gnm",
   "source": "https://github.com/google/GNM",
   "img": "repos/img/google-gnm.jpg",
-  "x_url": "",
+  "x_url": "https://x.com/ai_radar_/status/2137169233868104064",
   "id": "2026-12-27-repo-google-gnm",
-  "date": "2026-12-27T18:17:19+05:30"
+  "date": "2026-12-27T18:20:26+05:30"
  },
  {
   "type": "Prompt pack",
@@ -31,6 +31,21 @@
   "id": "pack-ai-prompts-for-teachers",
   "date": "2026-12-27T17:17:00+05:30",
   "source": ""
+ },
+ {
+  "type": "News",
+  "title": "SK hynix says it has begun mass-producing HBM4E, next-gen memory for AI chips.",
+  "summary": "Why it matters: AI chips are bottlenecked by memory, and Samsung is next.",
+  "points": [
+   "8 layers, 32 GB per stack",
+   "16+ Gbps per pin, 20%+ more efficient than HBM4"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2137101035344925161",
+  "date": "2026-12-27T13:49:26+05:30",
+  "link": "",
+  "source": "",
+  "img": "https://pbs.twimg.com/media/HaiCBp9bgAAy6Q_?format=jpg&name=small",
+  "id": "2026-12-27-news-sk-hynix-says-it-has-begun-mass-producing-hbm4e-next-gen-mem"
  },
  {
   "type": "Repo",
