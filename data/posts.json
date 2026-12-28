@@ -2,18 +2,18 @@
  {
   "type": "Repo",
   "title": "Trending AI repo: kalil0321/reverse-api-engineer",
-  "summary": "Turns any website with no API into a typed API client, built by your coding agent",
+  "summary": "Turns a site with no API into a typed API client. Why it matters: agents call APIs, not pages.",
   "points": [
-   "Reads the requests behind a site's pages",
-   "Writes a client in your language, then tests it",
-   "Hides recognised credentials from the model"
+   "★ 14.2k stars, +7.3k this week",
+   "Works with Claude Code, Codex",
+   "Hides credentials from the model"
   ],
   "link": "repos/#kalil0321-reverse-api-engineer",
   "source": "https://github.com/kalil0321/reverse-api-engineer",
   "img": "repos/img/kalil0321-reverse-api-engineer.jpg",
   "x_url": "https://x.com/ai_radar_/status/2137449646553440495",
   "id": "2026-12-28-repo-kalil0321-reverse-api-engineer",
-  "date": "2026-12-28T12:51:52+05:30"
+  "date": "2026-12-28T12:54:42+05:30"
  },
  {
   "type": "Cheatsheet",
@@ -26,6 +26,22 @@
   "x_url": "",
   "source": "",
   "points": []
+ },
+ {
+  "type": "Fact",
+  "title": "AlexNet, the model that won ImageNet 2012, was trained in a bedroom.",
+  "summary": "Why it matters: a home GPU rig helped spark deep learning.",
+  "points": [
+   "Two gaming GPUs, 3GB each",
+   "60M parameters, 5-6 days of training",
+   "15.3% top-5 error"
+  ],
+  "x_url": "https://x.com/ai_radar_/status/2137191799731151098",
+  "date": "2026-12-27T19:50:06+05:30",
+  "link": "",
+  "source": "https://en.wikipedia.org/wiki/AlexNet",
+  "img": "https://pbs.twimg.com/media/HajUkgfaoAAMYB-?format=jpg&name=small",
+  "id": "2026-12-27-fact-alexnet-the-model-that-won-imagenet-2012-was-trained-in-a-be"
  },
  {
   "type": "Repo",
@@ -71,7 +87,7 @@
   "x_url": "https://x.com/ai_radar_/status/2137101035344925161",
   "date": "2026-12-27T13:49:26+05:30",
   "link": "",
-  "source": "",
+  "source": "https://t.co/4sbF6chjwb",
   "img": "https://pbs.twimg.com/media/HaiCBp9bgAAy6Q_?format=jpg&name=small",
   "id": "2026-12-27-news-sk-hynix-says-it-has-begun-mass-producing-hbm4e-next-gen-mem"
  },
