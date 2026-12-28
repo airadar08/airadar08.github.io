@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Decision Trees Explained cheatsheet",
+  "summary": "How trees split data, and how to stop overfitting",
+  "link": "cheatsheets/#decision-trees-explained",
+  "img": "cheatsheets/img/decision-trees-explained.jpg",
+  "id": "2026-12-28-cheatsheet-decision-trees-explained",
+  "date": "2026-12-28T23:07:14+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Feature Engineering cheatsheet",
   "summary": "Turn raw columns into signals a model can use",
   "link": "cheatsheets/#feature-engineering",
