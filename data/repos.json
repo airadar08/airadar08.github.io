@@ -1,5 +1,24 @@
 [
  {
+  "slug": "kalil0321-reverse-api-engineer",
+  "repo": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "tagline": "Turns any website with no API into a typed API client, built by your coding agent",
+  "stars": "14.2k",
+  "trend": "+7.3k",
+  "language": "Python",
+  "license": "MIT",
+  "what": [
+   "Reads the requests behind a site's pages",
+   "Writes a client in your language, then tests it",
+   "Hides recognised credentials from the model"
+  ],
+  "read": "Fast-rising agent tool: real utility, but respect each site's terms of use",
+  "img": "repos/img/kalil0321-reverse-api-engineer.jpg",
+  "date": "2026-12-28",
+  "post": ""
+ },
+ {
   "slug": "google-gnm",
   "repo": "google/GNM",
   "url": "https://github.com/google/GNM",
