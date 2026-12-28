@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Feature Engineering cheatsheet",
+  "summary": "Turn raw columns into signals a model can use",
+  "link": "cheatsheets/#feature-engineering",
+  "img": "cheatsheets/img/feature-engineering.jpg",
+  "id": "2026-12-28-cheatsheet-feature-engineering",
+  "date": "2026-12-28T19:11:01+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: kalil0321/reverse-api-engineer",
   "summary": "Turns a site with no API into a typed API client. Why it matters: agents call APIs, not pages.",
