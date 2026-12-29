@@ -1,5 +1,21 @@
 [
  {
+  "type": "Repo",
+  "title": "Trending AI repo: Thysrael/Horizon",
+  "summary": "Your personal AI news radar: collects, scores and summarises the news you follow.",
+  "points": [
+   "Pulls RSS, Hacker News, Reddit, X, GitHub",
+   "AI scores each item 0–10, drops repeats",
+   "Daily briefing with context + discussion"
+  ],
+  "link": "repos/#thysrael-horizon",
+  "source": "https://github.com/Thysrael/Horizon",
+  "img": "repos/img/thysrael-horizon.jpg",
+  "x_url": "",
+  "id": "2026-12-29-repo-thysrael-horizon",
+  "date": "2026-12-29T14:14:26+05:30"
+ },
+ {
   "type": "Cheatsheet",
   "title": "Decision Trees Explained cheatsheet",
   "summary": "How trees split data, and how to stop overfitting",

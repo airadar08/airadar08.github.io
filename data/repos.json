@@ -1,5 +1,24 @@
 [
  {
+  "slug": "thysrael-horizon",
+  "repo": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "tagline": "Your personal AI news radar: collects, scores and summarises the news you follow.",
+  "stars": "23.1k",
+  "trend": "+6.2k",
+  "language": "Python",
+  "license": "MIT",
+  "what": [
+   "Pulls RSS, Hacker News, Reddit, X, GitHub",
+   "AI scores each item 0–10, drops repeats",
+   "Daily briefing with context + discussion"
+  ],
+  "read": "A self-hosted news filter you can tune with plain Markdown rules.",
+  "img": "repos/img/thysrael-horizon.jpg",
+  "date": "2026-12-29",
+  "post": ""
+ },
+ {
   "slug": "kalil0321-reverse-api-engineer",
   "repo": "kalil0321/reverse-api-engineer",
   "url": "https://github.com/kalil0321/reverse-api-engineer",
