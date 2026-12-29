@@ -1,5 +1,17 @@
 [
  {
+  "type": "Cheatsheet",
+  "title": "Reinforcement Learning Basics cheatsheet",
+  "summary": "How agents learn by trial, error and reward",
+  "link": "cheatsheets/#reinforcement-learning-basics",
+  "img": "cheatsheets/img/reinforcement-learning-basics.jpg",
+  "id": "2026-12-29-cheatsheet-reinforcement-learning-basics",
+  "date": "2026-12-29T20:13:56+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
   "type": "Repo",
   "title": "Trending AI repo: Thysrael/Horizon",
   "summary": "Your personal AI news radar: collects, scores and summarises the news you follow.",
