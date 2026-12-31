@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "RNNs & LSTMs Explained cheatsheet",
+  "summary": "How networks remember sequences",
+  "link": "cheatsheets/#rnns-lstms-explained",
+  "img": "cheatsheets/img/rnns-lstms-explained.jpg",
+  "id": "2026-12-31-cheatsheet-rnns-lstms-explained",
+  "date": "2026-12-31T21:00:12+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Transfer Learning Explained cheatsheet",
   "summary": "Reuse a trained model instead of starting from zero",
   "link": "cheatsheets/#transfer-learning-explained",
