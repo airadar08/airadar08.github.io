@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Transfer Learning Explained cheatsheet",
+  "summary": "Reuse a trained model instead of starting from zero",
+  "link": "cheatsheets/#transfer-learning-explained",
+  "img": "cheatsheets/img/transfer-learning-explained.jpg",
+  "id": "2026-12-31-cheatsheet-transfer-learning-explained",
+  "date": "2026-12-31T15:52:08+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "CNNs Explained cheatsheet",
   "summary": "How neural networks learn to see images",
   "link": "cheatsheets/#cnns-explained",
