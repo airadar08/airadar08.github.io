@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "CNNs Explained cheatsheet",
+  "summary": "How neural networks learn to see images",
+  "link": "cheatsheets/#cnns-explained",
+  "img": "cheatsheets/img/cnns-explained.jpg",
+  "id": "2026-12-31-cheatsheet-cnns-explained",
+  "date": "2026-12-31T11:12:51+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "Reinforcement Learning Basics cheatsheet",
   "summary": "How agents learn by trial, error and reward",
   "link": "cheatsheets/#reinforcement-learning-basics",
