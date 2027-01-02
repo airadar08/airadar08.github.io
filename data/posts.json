@@ -1,6 +1,18 @@
 [
  {
   "type": "Cheatsheet",
+  "title": "Autoencoders Explained cheatsheet",
+  "summary": "Compress data, then rebuild it to learn features",
+  "link": "cheatsheets/#autoencoders-explained",
+  "img": "cheatsheets/img/autoencoders-explained.jpg",
+  "id": "2027-01-02-cheatsheet-autoencoders-explained",
+  "date": "2027-01-02T23:11:52+05:30",
+  "x_url": "",
+  "source": "",
+  "points": []
+ },
+ {
+  "type": "Cheatsheet",
   "title": "RNNs & LSTMs Explained cheatsheet",
   "summary": "How networks remember sequences",
   "link": "cheatsheets/#rnns-lstms-explained",
